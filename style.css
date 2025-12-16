@@ -1,0 +1,441 @@
+/* Общие стили и сброс */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f8f8f8; /* Светлый фон всего сайта */
+    color: #333;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Контейнеры для центрирования */
+.header, main, .footer {
+    width: 100%;
+    margin: 0 auto;
+}
+
+section {
+    padding: 30px 0;
+}
+
+.product-grid, .info-banners, .footer-links-grid {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* --- Хедер --- */
+
+/* Верхняя панель */
+.top-bar {
+    background-color: #fff;
+    border-bottom: 1px solid #eee;
+    padding: 10px 0;
+    font-size: 14px;
+    display: flex;
+    justify-content: flex-end; /* Все элементы справа */
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.top-menu a {
+    margin-right: 20px;
+    color: #888;
+}
+
+.top-contact {
+    color: #333;
+    margin-right: 20px;
+}
+
+.top-login {
+    color: #888;
+}
+
+/* Основная часть хедера */
+.main-header-area {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #e91e63; /* Цвет лого - розовый */
+}
+
+.logo i {
+    font-size: 18px;
+    margin-right: 5px;
+}
+
+.search-bar {
+    display: flex;
+    border: 1px solid #e91e63;
+    border-radius: 20px;
+    overflow: hidden;
+    width: 400px;
+}
+
+.search-bar input {
+    border: none;
+    padding: 10px 15px;
+    flex-grow: 1;
+    outline: none;
+}
+
+.search-bar button {
+    background-color: #e91e63;
+    color: #fff;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+}
+
+.contact-info-block {
+    text-align: right;
+    font-weight: bold;
+}
+
+.call-btn {
+    background-color: transparent;
+    border: 1px solid #e91e63;
+    color: #e91e63;
+    padding: 5px 10px;
+    border-radius: 20px;
+    margin-top: 5px;
+    cursor: pointer;
+    font-size: 12px;
+    display: block; /* Чтобы кнопка была на новой строке */
+}
+
+/* Главное меню навигации */
+.main-nav {
+    background-color: #fff;
+    padding: 15px 0;
+    border-top: 1px solid #eee;
+    border-bottom: 1px solid #eee;
+    display: flex;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.main-nav a {
+    color: #333;
+    padding: 0 10px;
+    white-space: nowrap; /* Чтобы не переносились на новую строку */
+}
+
+.main-nav a.active {
+    color: #e91e63;
+    font-weight: bold;
+}
+
+/* --- 1. Главный промо-блок --- */
+.hero-section {
+    background-color: #f75d7e; /* Основной розовый цвет */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 40px 20px;
+    color: #fff;
+    border-radius: 5px;
+    position: relative;
+    overflow: hidden;
+    height: 450px;
+}
+
+.hero-content {
+    max-width: 40%;
+    z-index: 10;
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+.hero-content p {
+    font-size: 16px;
+    margin-bottom: 20px;
+    line-height: 1.4;
+}
+
+.hero-btn {
+    display: inline-block;
+    background-color: #fff;
+    color: #f75d7e;
+    padding: 10px 30px;
+    border-radius: 25px;
+    font-weight: bold;
+}
+
+.hero-image {
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 60%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.pink-circle {
+    position: absolute;
+    right: -100px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 600px;
+    height: 600px;
+    background-color: rgba(255, 255, 255, 0.2); /* Светло-розовый круг */
+    border-radius: 50%;
+}
+
+.hero-image img {
+    max-height: 80%;
+    max-width: 100%;
+    object-fit: contain;
+    position: relative;
+    z-index: 5;
+     /* Сместить кресло немного влево от центра круга */
+}
+
+
+/* --- 2. Спецпредложения и 5. Недавно смотрели --- */
+h2 {
+    text-align: left;
+    max-width: 1200px;
+    margin: 0 auto 20px;
+    padding: 0 20px;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+.product-card {
+    background-color: #fff;
+    border: 1px solid #eee;
+    padding: 15px;
+    text-align: center;
+    border-radius: 5px;
+}
+
+.product-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+.product-description {
+    font-size: 14px;
+    color: #333;
+    height: 40px;
+    overflow: hidden;
+    margin-bottom: 10px;
+}
+
+.product-price {
+    font-size: 20px;
+    font-weight: bold;
+    color: #e91e63;
+    margin-bottom: 15px;
+}
+
+.product-btn {
+    background-color: #fff;
+    color: #e91e63;
+    border: 1px solid #e91e63;
+    padding: 10px 0;
+    width: 100%;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.2s;
+}
+
+.product-btn:hover {
+    background-color: #e91e63;
+    color: #fff;
+}
+
+/* --- 3. Инфо-баннеры --- */
+.info-banners {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+    gap: 20px;
+}
+
+.banner {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    padding: 20px 30px;
+    border-radius: 5px;
+    color: #fff;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.banner i {
+    font-size: 40px;
+    margin-right: 20px;
+}
+
+.banner-text p:first-child {
+    font-size: 18px;
+    margin-bottom: 2px;
+}
+
+.banner-text p:last-child {
+    font-size: 14px;
+    font-weight: normal;
+}
+
+.banner button {
+    background-color: #fff;
+    color: #e91e63;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 25px;
+    font-weight: bold;
+    margin-left: auto;
+    cursor: pointer;
+}
+
+.subscribe-banner {
+    background-color: #f75d7e; /* Розовый */
+}
+
+.delivery-banner {
+    background-color: #ff6666; /* Красноватый */
+}
+
+
+/* --- 4. Лого-сетка "impuls" --- */
+.impuls-grid {
+    margin-top: 40px;
+    display: flex;
+    flex-wrap: wrap;
+    border: 1px solid #eee;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.impuls-col {
+    flex: 1 1 25%; /* 4 колонки */
+    min-width: 25%;
+    display: flex;
+    flex-direction: column;
+}
+
+.impuls-item {
+    font-size: 30px;
+    font-weight: bold;
+    color: #eee;
+    text-align: center;
+    padding: 30px 0;
+    border-bottom: 1px solid #eee;
+    border-right: 1px solid #eee;
+}
+
+/* Убираем лишние линии */
+.impuls-col:nth-child(4n) .impuls-item {
+    border-right: none;
+}
+.impuls-col .impuls-item:last-child {
+    border-bottom: none;
+}
+
+/* Выделяем четные/нечетные столбцы */
+.impuls-col:nth-child(odd) .impuls-item:nth-child(even),
+.impuls-col:nth-child(even) .impuls-item:nth-child(odd) {
+    color: #ccc;
+}
+
+
+/* --- Футер --- */
+.footer {
+    background-color: #fff;
+    border-top: 1px solid #eee;
+    margin-top: 40px;
+    padding: 30px 0 10px;
+}
+
+.footer-links-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    padding-bottom: 30px;
+    border-bottom: 1px solid #eee;
+}
+
+.footer-column h4 {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.footer-column ul {
+    list-style: none;
+    padding: 0;
+    font-size: 14px;
+}
+
+.footer-column ul li {
+    margin-bottom: 8px;
+}
+
+.footer-column ul li a {
+    color: #888;
+}
+
+.footer-bottom-bar {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+    color: #888;
+}
+
+.social-icons a {
+    margin-right: 15px;
+    font-size: 20px;
+    color: #888;
+}
+
+.contact-footer {
+    font-weight: bold;
+    color: #333;
+}
+
+.copyright {
+    text-align: center;
+    padding: 10px 0 20px;
+    font-size: 12px;
+    color: #aaa;
+}
